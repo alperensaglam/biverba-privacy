@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biverba — Privacy Policy / Gizlilik Politikası</title>
+<meta name="description" content="Privacy policy for the Biverba voice translation app. Biverba has no accounts, no analytics and no trackers.">
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    margin: 0 auto; padding: 2.5rem 1.25rem 5rem; max-width: 46rem;
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1a1c1e; background: #fdfcff;
+  }
+  h1 { font-size: 1.8rem; letter-spacing: -0.02em; margin-bottom: 0.25rem; }
+  h2 { font-size: 1.15rem; margin-top: 2.25rem; }
+  .meta { color: #74777f; font-size: 0.9rem; margin-top: 0; }
+  code { background: #ededf1; padding: 0.1em 0.35em; border-radius: 4px; font-size: 0.9em; }
+  ul { padding-left: 1.2rem; }
+  li { margin: 0.35rem 0; }
+  a { color: #855300; }
+  table { border-collapse: collapse; width: 100%; margin-top: 0.75rem; }
+  th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #c4c6d0; vertical-align: top; }
+  th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; color: #43474e; }
+  .switch {
+    display: flex; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none;
+    font-size: 0.9rem;
+  }
+  .switch li + li::before { content: "·"; margin-right: 0.5rem; color: #74777f; }
+  .callout {
+    border-left: 3px solid #855300; padding: 0.75rem 0 0.75rem 1rem; margin: 1.25rem 0;
+    background: #f5f1ea;
+  }
+  .callout p { margin: 0; }
+  hr { border: 0; border-top: 1px solid #c4c6d0; margin: 3.5rem 0; }
+  .scroll { overflow-x: auto; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #d4e4fa; background: #051424; }
+    code { background: #122131; }
+    a { color: #ffc174; }
+    .meta { color: #a08e7a; }
+    th, td { border-bottom-color: #273647; }
+    th { color: #d8c3ad; }
+    hr { border-top-color: #273647; }
+    .callout { border-left-color: #ffc174; background: #0d1c2c; }
+    .switch li + li::before { color: #a08e7a; }
+  }
+</style>
+</head>
+<body>
+
+<h1>Biverba — Privacy Policy</h1>
+<p class="meta">Effective date: 2 August 2026 · Last updated: 2 August 2026</p>
+
+<ul class="switch">
+  <li><strong>English</strong></li>
+  <li><a href="#turkce">Türkçe</a></li>
+</ul>
+
+<p>
+  Biverba is a voice translation app that lets two people share one phone and speak in
+  different languages. It has no accounts, no analytics, no advertising and no trackers,
+  and we operate no servers of our own. This policy describes exactly which data the app
+  touches and what happens to it.
+</p>
+
+<h2>Who we are</h2>
+<ul>
+  <li>App: <strong>Biverba</strong> — <code>com.alperen.biverbatranslate</code> (iOS),
+      <code>com.alperen.biverba</code> (Android)</li>
+  <li>Developer: Alperen Sağlam, Türkiye</li>
+  <li>Contact: <a href="mailto:alperensaglam177@gmail.com">alperensaglam177@gmail.com</a></li>
+</ul>
+<p>
+  Throughout this policy, “we” means the developer named above. We are the party
+  responsible for the app; there is no company, no team and no third-party operator behind it.
+</p>
+
+<h2>The microphone</h2>
+<p>
+  The microphone is open only while you hold down a talk button, or while listening is
+  locked on after a short tap. It is closed the rest of the time.
+</p>
+<p>
+  <strong>Biverba never records, stores or uploads audio.</strong> The app hands the
+  microphone stream to your device's own speech recognition — Apple's speech recognition on
+  iOS, Google's speech service on Android — and receives only the resulting text back. It
+  has no access to the raw audio at any point.
+</p>
+<p>
+  Depending on your device, the selected language and your system settings, that operating
+  system service may perform recognition on the device or send the audio to Apple's or
+  Google's servers. That processing is under the platform's control, not ours, and is
+  governed by their policies:
+  <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a> ·
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.
+</p>
+
+<h2>The only thing that leaves your device: the text to be translated</h2>
+<p>
+  Once your speech has become text, that text is sent over HTTPS to a translation service,
+  <strong>for the sole purpose of receiving its translation</strong>:
+</p>
+<ul>
+  <li><code>translate.googleapis.com</code> — primary translation
+      (<a href="https://policies.google.com/privacy">privacy policy</a>)</li>
+  <li><code>api.mymemory.translated.net</code> — fallback, used only if the first fails
+      (<a href="https://mymemory.translated.net/doc/privacy.php">privacy policy</a>)</li>
+</ul>
+<p>
+  Each request contains <strong>only the sentence to be translated plus a source and target
+  language code</strong>. No user identifier, account, device identifier, advertising ID,
+  IP-linked profile or location is attached, because the app holds none of these. We
+  reviewed both providers' published privacy policies before choosing them; we have no
+  contract with either, and once a request leaves your device that provider's own policy
+  applies to it. We receive no copy and keep no record of it.
+</p>
+
+<div class="callout">
+  <p>
+    <strong>Please keep in mind:</strong> whatever you say becomes text and is sent to the
+    translation service above. Avoid speaking passwords, payment card numbers, government
+    ID numbers, health details or anything else you would not want a third-party service to
+    process.
+  </p>
+</div>
+
+<h2>What stays on your device</h2>
+<div class="scroll">
+<table>
+  <tr><th>Data</th><th>Stored where</th><th>Deleted when</th></tr>
+  <tr>
+    <td>Conversation history — the sentences spoken and their translations</td>
+    <td>In memory only, never written to storage</td>
+    <td>When you close the app, or when you tap “Clear the conversation”</td>
+  </tr>
+  <tr>
+    <td>Theme preference, app language, selected language pair, whether the intro has been seen</td>
+    <td>The device's local app storage</td>
+    <td>When you uninstall the app</td>
+  </tr>
+</table>
+</div>
+<p>None of this leaves your device, and none of it is readable by us.</p>
+
+<h2>What Biverba does not do</h2>
+<ul>
+  <li>No account, no sign-in, no registration</li>
+  <li>No analytics, usage measurement or crash reporting</li>
+  <li>No advertising, advertising identifier or tracker of any kind</li>
+  <li>No cookies</li>
+  <li>No third-party SDKs — apart from the two HTTPS translation requests described above,
+      the app makes no outbound connections</li>
+  <li>No access to location, contacts, photos, files or calendar</li>
+  <li><strong>We do not sell, rent or share personal data</strong>, and we do not use your
+      data for profiling, marketing or model training</li>
+</ul>
+
+<h2>Permissions</h2>
+<ul>
+  <li><strong>Microphone</strong> (<code>RECORD_AUDIO</code> on Android,
+      <code>NSMicrophoneUsageDescription</code> on iOS) — to turn your speech into text.
+      Required; without it translation cannot work.</li>
+  <li><strong>Speech recognition</strong> (<code>NSSpeechRecognitionUsageDescription</code>,
+      iOS only) — to use the system recogniser.</li>
+  <li><strong>Internet</strong> (<code>INTERNET</code>) — for the translation request.</li>
+  <li><strong>Vibration</strong> (<code>VIBRATE</code>) — haptic feedback on the talk buttons.</li>
+</ul>
+<p>The app requests no other permissions.</p>
+
+<h2>Data retention and deletion</h2>
+<p>
+  We run no servers and hold no database, so there is nothing on our side to retain: we
+  never receive your text, your audio or any identifier. Retention is therefore entirely in
+  your hands:
+</p>
+<ul>
+  <li>Conversation history is discarded when the app closes, or immediately via
+      <em>Settings → Conversation → Clear the conversation</em>.</li>
+  <li>The stored preferences (theme, app language, language pair, intro flag) are removed
+      when you uninstall the app.</li>
+  <li>Text already sent to a translation provider is retained, if at all, according to that
+      provider's own policy, linked above. Requests to them are made without any identifier,
+      so they cannot be traced back to you by us or by anyone using our app.</li>
+</ul>
+
+<h2>Your choices and your rights</h2>
+<ul>
+  <li>You can <strong>withdraw microphone consent at any time</strong> in your device
+      settings (iOS: Settings → Biverba; Android: Settings → Apps → Biverba → Permissions).
+      The app will keep opening and will show a notice instead of crashing.</li>
+  <li>You can remove everything the app has stored by <strong>uninstalling it</strong>.</li>
+  <li>Where laws such as the GDPR or Türkiye's KVKK grant you rights of access,
+      rectification, erasure, objection or portability, these apply to personal data a
+      controller holds about you. We hold none — no account, no identifier, no stored
+      content — so there is nothing for us to disclose, correct or erase. If you believe
+      otherwise, write to us at the address below and we will respond within 30 days.</li>
+</ul>
+
+<h2>International users</h2>
+<p>
+  The translation providers named above operate globally, so the sentence you translate may
+  be processed on servers outside your country, including outside the European Economic
+  Area. Where processing your text is necessary to provide the translation you asked for,
+  our legal basis is the performance of that request; you control it entirely by choosing
+  whether to speak.
+</p>
+
+<h2>Children</h2>
+<p>
+  Biverba is not directed at children under 13 and we do not knowingly collect any data from
+  them. The app contains no advertising, no in-app purchases, no user accounts and no way
+  for users to communicate with strangers.
+</p>
+
+<h2>Changes to this policy</h2>
+<p>
+  If this policy changes, the effective date above is updated and the current version is
+  published at this address. If a change ever broadens the categories of data the app sends
+  or stores, it will also be announced inside the app before taking effect.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions, corrections or privacy requests:
+  <a href="mailto:alperensaglam177@gmail.com">alperensaglam177@gmail.com</a>
+</p>
+
+<hr>
+
+<h1 id="turkce">Biverba — Gizlilik Politikası</h1>
+<p class="meta">Yürürlük tarihi: 2 Ağustos 2026 · Son güncelleme: 2 Ağustos 2026</p>
+
+<ul class="switch">
+  <li><a href="#">English</a></li>
+  <li><strong>Türkçe</strong></li>
+</ul>
+
+<p>
+  Biverba, iki kişinin aynı telefonu paylaşarak farklı dillerde konuşmasını sağlayan bir
+  sesli çeviri uygulamasıdır. Hesap açmanızı istemez, sizi tanımlamaz, kullanım verinizi
+  toplamaz; reklamı, izleyicisi ve analitiği yoktur. Kendimize ait bir sunucu
+  çalıştırmıyoruz. Bu metin, uygulamanın hangi verilere dokunduğunu ve bunlarla ne
+  olduğunu olduğu gibi anlatır.
+</p>
+
+<h2>Kimiz</h2>
+<ul>
+  <li>Uygulama: <strong>Biverba</strong> — <code>com.alperen.biverbatranslate</code> (iOS),
+      <code>com.alperen.biverba</code> (Android)</li>
+  <li>Geliştirici: Alperen Sağlam, Türkiye</li>
+  <li>İletişim: <a href="mailto:alperensaglam177@gmail.com">alperensaglam177@gmail.com</a></li>
+</ul>
+<p>
+  Bu metindeki “biz”, yukarıda adı geçen geliştiricidir. Uygulamadan sorumlu olan taraf
+  budur; arkasında bir şirket, ekip veya üçüncü taraf işletmeci yoktur.
+</p>
+
+<h2>Mikrofon</h2>
+<p>
+  Mikrofon yalnızca bir konuşma butonuna basılı tuttuğunuz ya da kısa dokunuşla dinlemeyi
+  kilitlediğiniz sürece açıktır. Geri kalan zamanda kapalıdır.
+</p>
+<p>
+  <strong>Biverba ses kaydı almaz, saklamaz ve hiçbir yere yüklemez.</strong> Uygulama
+  mikrofon akışını cihazınızın kendi konuşma tanıma motoruna devreder — iOS'ta Apple'ın
+  konuşma tanıması, Android'de Google konuşma servisi — ve yalnızca metin sonucunu geri
+  alır. Ham sese hiçbir aşamada erişmez.
+</p>
+<p>
+  Cihazınıza, seçili dile ve sistem ayarlarınıza bağlı olarak bu işletim sistemi servisi
+  tanımayı cihazda yapabilir ya da sesi Apple'ın veya Google'ın sunucularına gönderebilir.
+  Bu işlem bizim değil, platformun denetimindedir ve onların politikalarına tabidir:
+  <a href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a> ·
+  <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a>.
+</p>
+
+<h2>Cihaz dışına çıkan tek şey: çevrilecek metin</h2>
+<p>
+  Konuşmanız metne dönüştükten sonra bu metin, <strong>yalnızca çevirisini almak
+  amacıyla</strong> HTTPS üzerinden bir çeviri servisine gönderilir:
+</p>
+<ul>
+  <li><code>translate.googleapis.com</code> — birincil çeviri
+      (<a href="https://policies.google.com/privacy">gizlilik politikası</a>)</li>
+  <li><code>api.mymemory.translated.net</code> — yalnızca birincisi başarısız olursa devreye
+      giren yedek
+      (<a href="https://mymemory.translated.net/doc/privacy.php">gizlilik politikası</a>)</li>
+</ul>
+<p>
+  Her istek <strong>yalnızca çevrilecek cümleyi, kaynak ve hedef dil kodunu</strong> içerir.
+  Hiçbir kullanıcı kimliği, hesap bilgisi, cihaz kimliği, reklam kimliği, IP'ye bağlı profil
+  veya konum eklenmez — çünkü uygulamada bunların hiçbiri yoktur. İki sağlayıcının da
+  yayımlanmış gizlilik politikalarını seçmeden önce inceledik; ikisiyle de sözleşmemiz
+  yoktur ve bir istek cihazınızdan çıktıktan sonra o sağlayıcının kendi politikası geçerli
+  olur. Bize bir kopyası gelmez, hiçbir kaydını tutmayız.
+</p>
+
+<div class="callout">
+  <p>
+    <strong>Şunu aklınızda tutun:</strong> söylediğiniz her şey metne dönüşüp yukarıdaki
+    çeviri servisine gönderilir. Parola, kart numarası, kimlik numarası, sağlık bilgisi gibi
+    üçüncü bir servisin işlemesini istemeyeceğiniz şeyleri söylemekten kaçının.
+  </p>
+</div>
+
+<h2>Cihazda kalanlar</h2>
+<div class="scroll">
+<table>
+  <tr><th>Veri</th><th>Nerede tutulur</th><th>Ne zaman silinir</th></tr>
+  <tr>
+    <td>Konuşma geçmişi — söylenen cümleler ve çevirileri</td>
+    <td>Yalnızca bellekte, depolamaya hiç yazılmaz</td>
+    <td>Uygulamayı kapattığınızda ya da “Konuşmayı temizle”ye dokunduğunuzda</td>
+  </tr>
+  <tr>
+    <td>Tema tercihi, arayüz dili, seçili dil çifti, tanıtımın görülüp görülmediği</td>
+    <td>Cihazın yerel uygulama deposunda</td>
+    <td>Uygulamayı kaldırdığınızda</td>
+  </tr>
+</table>
+</div>
+<p>Bunların hiçbiri cihazdan çıkmaz ve hiçbiri bizim tarafımızdan okunamaz.</p>
+
+<h2>Biverba'nın yapmadıkları</h2>
+<ul>
+  <li>Hesap, giriş, kayıt yok</li>
+  <li>Analitik, kullanım ölçümü, çökme raporlama yok</li>
+  <li>Reklam, reklam kimliği, hiçbir türden izleyici yok</li>
+  <li>Çerez yok</li>
+  <li>Üçüncü taraf SDK yok — yukarıda anlatılan iki HTTPS çeviri isteği dışında uygulama
+      hiçbir dış bağlantı kurmaz</li>
+  <li>Konum, rehber, fotoğraf, dosya veya takvim erişimi yok</li>
+  <li><strong>Kişisel veri satmıyor, kiralamıyor ve paylaşmıyoruz</strong>; verinizi
+      profilleme, pazarlama veya model eğitimi için kullanmıyoruz</li>
+</ul>
+
+<h2>İzinler</h2>
+<ul>
+  <li><strong>Mikrofon</strong> (Android'de <code>RECORD_AUDIO</code>, iOS'ta
+      <code>NSMicrophoneUsageDescription</code>) — konuşmanızı metne çevirmek için.
+      Zorunludur; verilmezse çeviri çalışmaz.</li>
+  <li><strong>Konuşma tanıma</strong> (<code>NSSpeechRecognitionUsageDescription</code>,
+      yalnızca iOS) — sistemin tanıyıcısını kullanmak için.</li>
+  <li><strong>İnternet</strong> (<code>INTERNET</code>) — çeviri isteği için.</li>
+  <li><strong>Titreşim</strong> (<code>VIBRATE</code>) — konuşma butonlarındaki dokunsal
+      geri bildirim.</li>
+</ul>
+<p>Uygulama bunların dışında hiçbir izin istemez.</p>
+
+<h2>Verinin saklanması ve silinmesi</h2>
+<p>
+  Sunucumuz ve veritabanımız olmadığı için bizim tarafımızda saklanacak bir şey yok:
+  metniniz, sesiniz veya herhangi bir kimlik bilgisi bize hiç ulaşmıyor. Dolayısıyla
+  saklama tamamen sizin elinizde:
+</p>
+<ul>
+  <li>Konuşma geçmişi uygulama kapanınca silinir; dilerseniz
+      <em>Ayarlar → Konuşma → Konuşmayı temizle</em> ile hemen silebilirsiniz.</li>
+  <li>Cihazda tutulan tercihler (tema, arayüz dili, dil çifti, tanıtım bayrağı) uygulamayı
+      kaldırdığınızda ortadan kalkar.</li>
+  <li>Çeviri sağlayıcısına gönderilmiş bir metin, saklanıyorsa, o sağlayıcının yukarıda
+      bağlantısı verilen kendi politikasına göre saklanır. İstekler hiçbir kimlik bilgisi
+      taşımadan yapıldığı için ne bizim ne de uygulamayı kullanan bir başkasının bu metni
+      size bağlaması mümkün değildir.</li>
+</ul>
+
+<h2>Seçimleriniz ve haklarınız</h2>
+<ul>
+  <li>Mikrofon iznini <strong>istediğiniz an geri çekebilirsiniz</strong> (iOS: Ayarlar →
+      Biverba; Android: Ayarlar → Uygulamalar → Biverba → İzinler). Uygulama yine açılır,
+      çökmek yerine bir uyarı gösterir.</li>
+  <li>Uygulamanın cihazda tuttuğu her şeyi <strong>uygulamayı kaldırarak</strong>
+      silebilirsiniz.</li>
+  <li>KVKK ve GDPR gibi düzenlemelerin tanıdığı erişim, düzeltme, silme, itiraz ve
+      taşınabilirlik hakları, bir veri sorumlusunun sizin hakkınızda tuttuğu kişisel veriye
+      ilişkindir. Bizde böyle bir veri yok — hesap yok, kimlik yok, saklanan içerik yok —
+      dolayısıyla açıklayacağımız, düzelteceğimiz veya sileceğimiz bir şey bulunmuyor.
+      Aksini düşünüyorsanız aşağıdaki adrese yazın, 30 gün içinde yanıtlayalım.</li>
+</ul>
+
+<h2>Yurt dışı kullanım</h2>
+<p>
+  Yukarıda adı geçen çeviri sağlayıcıları küresel çalışıyor; bu yüzden çevirdiğiniz cümle
+  ülkenizin dışındaki, Avrupa Ekonomik Alanı dışındakiler de dahil, sunucularda
+  işlenebilir. Metninizin işlenmesi tam olarak istediğiniz çeviriyi üretmek için gerekli
+  olduğundan hukuki dayanağımız bu talebin yerine getirilmesidir; süreci konuşup
+  konuşmamayı seçerek tamamen siz denetlersiniz.
+</p>
+
+<h2>Çocuklar</h2>
+<p>
+  Biverba 13 yaşın altındaki çocuklara yönelik değildir ve onlardan bilerek veri toplamaz.
+  Uygulamada reklam, uygulama içi satın alma, kullanıcı hesabı ve yabancılarla iletişim
+  kurulabilecek herhangi bir özellik bulunmaz.
+</p>
+
+<h2>Bu metindeki değişiklikler</h2>
+<p>
+  Bu politika değişirse yukarıdaki yürürlük tarihi güncellenir ve güncel sürüm bu adreste
+  yayımlanır. Uygulamanın gönderdiği veya sakladığı veri türlerini genişleten bir değişiklik
+  olursa, yürürlüğe girmeden önce uygulama içinde de duyurulur.
+</p>
+
+<h2>İletişim</h2>
+<p>
+  Soru, düzeltme ve gizlilik talepleri için:
+  <a href="mailto:alperensaglam177@gmail.com">alperensaglam177@gmail.com</a>
+</p>
+
+</body>
+</html>
